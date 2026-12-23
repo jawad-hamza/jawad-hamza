@@ -4,19 +4,19 @@ I'm a software developer in Mirpur, Azad Kashmir. I build business systems and A
 
 ## Selected work
 
-**[FastCopy](https://github.com/jawad-hamza/fastcopy)** · C#, .NET Framework
+**[FastCopy](https://github.com/jawad-hamza/fastcopy)** · C#, .NET Framework<br>
 A portable Windows app for copying large numbers of small files in parallel. One 84 KB file, nothing to install, with published benchmarks.
 
-**[Restaurant Management System](https://github.com/jawad-hamza/RMS)** · Django, REST Framework, JavaScript
+**[Restaurant Management System](https://github.com/jawad-hamza/RMS)** · Django, REST Framework, JavaScript<br>
 Touch-first order screen, kitchen queue, table map and back office.
 
-**[Color Detector](https://github.com/jawad-hamza/colordetector)** · Python, OpenCV, scikit-learn
+**[Color Detector](https://github.com/jawad-hamza/colordetector)** · Python, OpenCV, scikit-learn<br>
 Matches thread spools to their numbered boxes using a webcam.
 
-**ZehnBot** · FastAPI, React, PostgreSQL, Docker *(private code)*
+**ZehnBot** · FastAPI, React, PostgreSQL, Docker *(private code)*<br>
 A multi-tenant AI chatbot platform. Customers load a bot with their own knowledge and add it to their website with one script tag. It combines keyword and vector search, streams replies, captures leads, and lists the questions it couldn't answer.
 
-**Retail POS and accounting** · Django *(private code)*
+**Retail POS and accounting** · Django *(private code)*<br>
 Checkout, inventory and double-entry accounting in one system, available as an offline Windows installer or hosted.
 
 ## What I work with
